@@ -1,0 +1,204 @@
+<section class="section-2 container-fluid p-2">
+        <!-- Companies -->
+        <div class="companies swiper container p-5">
+            <div class="justify-content-center align-items-center g-5 p-5 swiper-wrapper">
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <img src="images/wellness-beauty-saloon.png" alt="" class="img-fluid m-auto">
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <img src="images/astrid-and-robert.png" alt="" class="img-fluid m-auto">
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <img src="images/michells-and-bryant.png" alt="" class="img-fluid m-auto">
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <img src="images/cafe-40.png" alt="" class="img-fluid m-auto">
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <img src="images/wellness-beauty-saloon.png" alt="" class="img-fluid m-auto">
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <img src="images/astrid-and-robert.png" alt="" class="img-fluid m-auto">
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+    <div class="section-11_text-wrapper justify-content-center text-white">
+                        <h1 class="display-5 fw-bold  mt-lg-3">Inquire About our Web Based Digital Marketing Firm</h1>
+                        <p class="fs-6 my-3 fw-normal">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed
+                            eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                            veniam, quis nostrud ectetur adipis.</p>
+
+                        <ul class="list-unstyled my-3">
+                            <li class="ms-lg-3">Mectetur adipisicing elit, sed do eiusmod tempor</li>
+                            <li class="ms-lg-3">Mectetur adipisicing elit, sed do eiusmod tempor</li>
+                        </ul>
+
+                        <div class="d-flex align-items-center mt-5">
+                            <button class="get_started_btn btn text-white rounded-0 shadow-none px-4 py-2 me-4">Discover
+                                Services</button>
+                        </div>
+                    </div>
+
+
+
+                    <div
+                            class="row row-cols-1 row-cols-lg-2 d-flex justify-content-center align-items-center g-2 product-cards">
+
+                            <!-- Card-1 -->
+                            <div class="col d-flex justify-content-center align-items-center p-3">
+                                <div class="card rounded-0 shadow-none">
+                                    <img src="images/a1.jpg.jpg" class="card-img-top rounded-0 img-fluid" alt="...">
+                                    <div class="card-body card-body-1">
+                                        <h1 class="fw-bold">Powerfully Simple Email
+                                            Template Builder</h1>
+                                        <p class="fs-6">Create, keep, and send email templates online without any
+                                            coding skills Make animated static website presentations</p>
+
+                                        <ul
+                                            class="list-unstyled d-flex justify-content-center flex-column align-items-lg-start">
+                                            <li class="d-flex align-items-center mb-2">
+                                                <i class="fa-solid fa-circle-check me-3"
+                                                    style="color: rgba(94, 225, 218, 1)"></i>
+                                                <div>
+                                                    <p class="mb-0">Drag & Drop WYSIWYG Builder</p>
+                                                </div>
+                                            </li>
+
+                                            <li class="d-flex align-items-center mb-2">
+                                                <i class="fa-solid fa-circle-check me-3"
+                                                    style="color: rgba(94, 225, 218, 1)"></i>
+                                                <div>
+                                                    <p class="mb-0">Collaborate with Teammates</p>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card-2 -->
+                            <div class="col d-flex justify-content-center align-items-center p-3">
+                                <div class="card rounded-0 shadow-none ">
+                                    <img src="images/a2.jpg.jpg" class="card-img-top rounded-0 img-fluid" alt="...">
+                                    <div class="card-body card-body-2">
+                                        <h1 class="fw-bold">Website Builder for
+                                            Animated Static Webpages</h1>
+                                        <p class="fs-6">Create, keep, and send email templates online without any
+                                            coding skills Make animated static website presentations</p>
+
+                                        <ul
+                                            class="list-unstyled d-flex justify-content-center flex-column align-items-lg-start">
+                                            <li class="d-flex align-items-center mb-2">
+                                                <i class="fa-solid fa-circle-check me-3"
+                                                    style="color: rgba(226, 213, 132, 1)"></i>
+                                                <div>
+                                                    <p class="mb-0">Built-in Modules and Examples</p>
+                                                </div>
+                                            </li>
+
+                                            <li class="d-flex align-items-center mb-2">
+                                                <i class="fa-solid fa-circle-check me-3"
+                                                    style="color: rgba(226, 213, 132, 1)"></i>
+                                                <div>
+                                                    <p class="mb-0">Edit the Content and Media</p>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card-3 -->
+                            <div class="col d-flex justify-content-center align-items-center p-3">
+                                <div class="card rounded-0 shadow-none">
+                                    <img src="images/a3.jpg.jpg" class="card-img-top rounded-0 img-fluid" alt="...">
+                                    <div class="card-body card-body-3">
+                                        <h1 class="fw-bold">Drag & Drop Bootstrap
+                                            Template Builder</h1>
+                                        <p class="fs-6">Create, keep, and send email templates online without any coding
+                                            skills Make animated static website presentations</p>
+
+                                        <ul
+                                            class="list-unstyled d-flex justify-content-center flex-column align-items-lg-start">
+                                            <li class="d-flex align-items-center mb-2">
+                                                <i class="fa-solid fa-circle-check me-3"
+                                                    style="color: rgba(252, 177, 188, 1)"></i>
+                                                <div>
+                                                    <p class="mb-0">Drag & Drop WYSIWYG Builder</p>
+                                                </div>
+                                            </li>
+
+                                            <li class="d-flex align-items-center mb-2">
+                                                <i class="fa-solid fa-circle-check me-3"
+                                                    style="color: rgba(252, 177, 188, 1)"></i>
+                                                <div>
+                                                    <p class="mb-0">Bootstrap 4 Based Templates</p>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card-4 -->
+                            <div class="col d-flex justify-content-center align-items-center p-3">
+                                <div class="card rounded-0 shadow-none">
+                                    <img src="images/a4.jpg.jpg" class="card-img-top rounded-0 img-fluid" alt="...">
+                                    <div class="card-body card-body-4">
+                                        <h1 class="fw-bold">Powerfully Simple Email
+                                            Template Builder</h1>
+                                        <p class="fs-6">Create, keep, and send email templates online without any coding
+                                            skills Make animated static website presentations</p>
+
+                                        <ul
+                                            class="list-unstyled d-flex justify-content-center flex-column align-items-lg-start">
+                                            <li class="d-flex align-items-center mb-2">
+                                                <i class="fa-solid fa-circle-check me-3"
+                                                    style="color: rgba(185, 177, 255, 1)"></i>
+                                                <div>
+                                                    <p class="mb-0">Drag & Drop WYSIWYG Builder</p>
+                                                </div>
+                                            </li>
+
+                                            <li class="d-flex align-items-center mb-2">
+                                                <i class="fa-solid fa-circle-check me-3"
+                                                    style="color: rgba(185, 177, 255, 1)"></i>
+                                                <div>
+                                                    <p class="mb-0">Collaborate with Teammates</p>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                        <div class="card mb-3" style="width: 18rem;">
+                                <div class="card-body">
+                                    <h2 class="fw-bold">Our Values</h2>
+                                    <p class="vision_text">Investigationes demonstraverunt
+                                    lectores legere me lius quod ii legunt
+                                    saepius est notare quam littera gothica,
+                                    quam nunc putamus parum claram.
+                                    Eodem modo typi, qui nunc nobis
+                                    videntur parum clari, fiant sollemnes in
+                                    futurum odio</p>
+                                    <button class="read_more_btn btn text-white rounded-0  px-4 py-1 me-4">Read More</button>
+                                </div>
+                            </div>
